@@ -2,7 +2,8 @@
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
-const supabaseUrl = 'PASTE_YOUR_SUPABASE_PROJECT_URL';
+const supabaseUrl = https://vmhtdmacreuotocihctn.supabase.co
+;
 const supabaseAnonKey = 'PASTE_YOUR_SUPABASE_ANON_KEY';
 
 Future<void> main() async {
